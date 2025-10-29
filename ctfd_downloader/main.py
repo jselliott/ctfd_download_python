@@ -204,7 +204,7 @@ def main():
 
                     F = S.get(dl_url, stream=True)
 
-                    fname = urlparse(f_url).path.split("/")[-1]
+                    fname = urlparse(dl_url).path.split("/")[-1]
 
                     if link[0] in ["/", "\\"]:
                         link = link[1:]
