@@ -186,6 +186,10 @@ def main():
             chall_readme.write("# %s\n\n" % chal_data["name"])
             chall_readme.write("## Description\n\n%s\n\n" % chal_data["description"])
 
+            # Add connection info if it exists
+            if "connection_info" in chal_data and chal_data["connection_info"]:
+                chall_readme.write("## Connection Info\n\n```\n%s\n```\n\n" % chal_data["connection_info"])
+
             files_header = False
 
             # Find links in description
